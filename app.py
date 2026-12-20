@@ -41,7 +41,10 @@ def load_project_data():
 def load_ml_bundle(panel_df: pd.DataFrame):
     bundle_path = DATA_DIR / "uhi_ml_bundle.joblib"
     if bundle_path.exists():
-        return joblib.load(bundle_path)
+        try:
+            return joblib.load(bundle_path)
+        except Exception:
+            pass
     return train_uhi_model(panel_df)
 
 
