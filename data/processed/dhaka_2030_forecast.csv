@@ -1,0 +1,15 @@
+zone_id,zone_name,zone_name_bn,zone_type,latest_year,target_year,latest_ndvi,projected_ndvi,latest_green_cover_pct,projected_green_cover_pct,latest_ndbi,projected_ndbi,latest_lst_c,projected_lst_c,landcover_uhi_delta_c,lst_change_vs_latest_c,obs_10yr_ndvi_change,obs_10yr_green_pct_change,risk_tier
+Z10,Tejgaon Industrial & Karwan Bazar,তেজগাঁও শিল্পাঞ্চল ও কারওয়ান বাজার,Industrial & Commercial Core,2025,2030,0.231,0.2381,42.48,44.13,0.0056,0.01,40.8,41.6,0.005,0.8,0.0055,1.07,Critical Heat Risk
+Z13,Old Dhaka (Lalbagh & Kotwali),পুরান ঢাকা (লালবাগ ও কোতোয়ালি),Ultra-Dense Historic Core,2025,2030,0.1974,0.2035,26.42,27.19,0.0329,0.0418,40.48,41.24,-0.041,0.755,0.0153,2.48,Critical Heat Risk
+Z14,"Jatrabari, Shyampur & Demra","যাত্রাবাড়ী, শ্যামপুর ও ডেমরা",Industrial & Highway Corridor,2025,2030,0.2186,0.1984,35.08,27.32,-0.0006,0.0332,40.33,41.18,0.054,0.849,-0.0409,-13.24,Critical Heat Risk
+Z06,Bashundhara & Badda North,বসুন্ধরা ও উত্তর বাড্ডা,Rapid Eastward Urbanization,2025,2030,0.2748,0.2655,63.13,62.7,-0.002,0.0202,39.74,40.97,0.434,1.229,-0.018,-0.85,Critical Heat Risk
+Z09,"Dhanmondi, Ramna & Sher-e-Bangla","ধানমন্ডি, রমনা ও শেরেবাংলা নগর",Historic Urban Parks & Mixed,2025,2030,0.2747,0.2781,55.54,55.86,-0.0133,-0.0054,39.97,40.95,0.188,0.984,-0.0077,-2.02,High Heat Risk
+Z12,"Motijheel, Paltan & Mugda","মতিঝিল, পল্টন ও মুগদা",Central Business District (CBD),2025,2030,0.2188,0.2242,33.16,33.85,0.0056,0.0182,40.01,40.95,0.149,0.944,-0.0008,-3.12,High Heat Risk
+Z08,"Mohammadpur, Adabor & Bosila","মোহাম্মদপুর, আদাবর ও বসিলা",Floodplain Housing Expansion,2025,2030,0.2235,0.2162,34.69,31.7,0.018,0.0289,40.03,40.87,0.039,0.834,-0.0132,-4.8,High Heat Risk
+Z02,Pallabi & Mirpur North,পল্লবী ও মিরপুর উত্তর (১০-১২),High-Density Residential,2025,2030,0.25,0.2424,45.67,42.61,-0.0055,0.0076,40.0,40.86,0.066,0.861,-0.019,-7.72,Moderate Heat Risk
+Z03,Uttara & Airport,উত্তরা ও বিমানবন্দর,Planned Urban & Transit,2025,2030,0.237,0.214,45.68,36.14,0.0049,0.0242,40.02,40.86,0.048,0.843,-0.0381,-15.86,Moderate Heat Risk
+Z11,"Rampura, Khilgaon & Aftabnagar","রামপুরা, খিলগাঁও ও আফতাবনগর",Wetland-to-Residential Corridor,2025,2030,0.2572,0.2566,48.01,46.47,-0.0293,-0.0161,38.74,40.1,0.562,1.358,-0.0193,-8.17,Moderate Heat Risk
+Z01,Mirpur West & Botanical Garden,মিরপুর পশ্চিম ও বোটানিক্যাল গার্ডেন,Urban Green Sink & Residential,2025,2030,0.3,0.2814,57.42,50.82,-0.0422,-0.0274,38.96,39.87,0.116,0.912,-0.0473,-12.16,Cool / Green Buffer
+Z07,"Gulshan, Banani & Baridhara","গুলশান, বনানী ও বারিধারা",Mixed Commercial & Lakeside,2025,2030,0.2944,0.2888,67.91,65.16,-0.0479,-0.0397,38.5,39.5,0.203,0.998,-0.0227,-5.75,Cool / Green Buffer
+Z05,Purbachal & Khilkhet East,পূর্বাচল ও খিলক্ষেত পূর্ব,Green-to-Township Transition,2025,2030,0.38,0.3633,88.45,88.34,-0.0593,-0.0377,38.16,39.36,0.401,1.197,-0.0424,3.34,Cool / Green Buffer
+Z04,Dakshinkhan & Ashkona,দক্ষিণখান ও আশকোনা,Rapid Peri-Urban Expansion,2025,2030,0.4066,0.3886,89.99,86.43,-0.1014,-0.0891,36.99,38.38,0.599,1.394,-0.0278,-4.92,Cool / Green Buffer

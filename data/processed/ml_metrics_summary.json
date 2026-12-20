@@ -1,0 +1,68 @@
+{
+  "start_year": 2015,
+  "end_year": 2025,
+  "num_years": 11,
+  "num_zones": 14,
+  "city_green_2015_pct": 57.53,
+  "city_green_2025_pct": 52.4,
+  "city_green_delta_pct": -5.12,
+  "city_ndvi_2015": 0.2886,
+  "city_ndvi_2025": 0.2688,
+  "hottest_zone_2025": "Tejgaon Industrial & Karwan Bazar",
+  "hottest_lst_2025_c": 40.8,
+  "coolest_zone_2025": "Dakshinkhan & Ashkona",
+  "coolest_lst_2025_c": 36.99,
+  "uhi_spread_2025_c": 3.81,
+  "avg_cooling_15pct_greening_c": -0.514,
+  "max_cooling_15pct_greening_c": -1.217,
+  "cv_metrics": {
+    "r2": 0.9498,
+    "rmse_c": 0.76,
+    "mae_c": 0.6073,
+    "uhi_anomaly_r2": 0.5271
+  },
+  "top_features": [
+    {
+      "feature": "mean_ndbi",
+      "importance": 0.38324613402475616
+    },
+    {
+      "feature": "green_cover_pct",
+      "importance": 0.14442219571319437
+    },
+    {
+      "feature": "builtup_pct",
+      "importance": 0.13596707373980785
+    },
+    {
+      "feature": "mean_ndwi",
+      "importance": 0.1007989197439434
+    },
+    {
+      "feature": "mean_ndvi",
+      "importance": 0.07571850351397956
+    },
+    {
+      "feature": "centroid_lon",
+      "importance": 0.06270932904550391
+    },
+    {
+      "feature": "water_pct",
+      "importance": 0.0432508928212677
+    },
+    {
+      "feature": "dist_to_cbd_km",
+      "importance": 0.03038719415396721
+    },
+    {
+      "feature": "centroid_lat",
+      "importance": 0.02349975724358004
+    }
+  ],
+  "figures": [
+    "outputs\\figures\\01_dhaka_satellite_comparison_maps.png",
+    "outputs\\figures\\02_zone_green_loss_and_ndvi_lst_coupling.png",
+    "outputs\\figures\\03_ml_validation_and_feature_importance.png",
+    "outputs\\figures\\04_2030_forecast_and_greening_cooling.png"
+  ]
+}
