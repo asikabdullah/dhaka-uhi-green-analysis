@@ -1,5 +1,9 @@
 # Capital Dhaka: 10-Year Urban Heat Island (LST) & Green Cover (NDVI) Geospatial ML Analysis
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://dhaka-uhi-green-analysis.streamlit.app/)
+
+**Live Interactive Dashboard:** https://dhaka-uhi-green-analysis.streamlit.app/
+
 End-to-end **Data Science, Remote Sensing & Geospatial Machine Learning** project analyzing **10+ years (2015–2025) of real USGS Landsat 8 & 9 Collection 2 Level-2 satellite imagery** over **Capital Dhaka (Dhaka Metropolitan Area)** to quantify how vegetation and wetland loss drive the **Urban Heat Island (UHI)** effect—and to forecast **2030 heat-risk hotspots** and simulate counterfactual **urban tree-planting cooling impacts**.
 
 ![Capital Dhaka 10-Year Satellite NDVI & LST Comparison](outputs/figures/01_dhaka_satellite_comparison_maps.png)
